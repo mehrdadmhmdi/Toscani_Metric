@@ -1,0 +1,10 @@
+{
+  "name": "mmd_d2_s1p5",
+  "d": 2,
+  "s": 1.5,
+  "K": 80,
+  "n": 2500,
+  "M": 4096,
+  "seed": 4,
+  "exp": "exp5_p2_mmd_identity"
+}

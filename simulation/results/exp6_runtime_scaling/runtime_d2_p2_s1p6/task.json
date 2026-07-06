@@ -1,0 +1,8 @@
+{
+  "name": "runtime_d2_p2_s1p6",
+  "d": 2,
+  "p": 2,
+  "s": 1.6,
+  "seed": 5,
+  "exp": "exp6_runtime_scaling"
+}

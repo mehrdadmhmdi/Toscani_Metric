@@ -1,0 +1,41 @@
+{
+  "name": "dotmark_run",
+  "MAIN_FOLDER": "data/Data",
+  "RES_LIST": [
+    32,
+    64,
+    128,
+    256
+  ],
+  "P_LIST": [
+    2,
+    5
+  ],
+  "S_GRID": {
+    "2": [
+      1.01,
+      1.34,
+      1.66,
+      1.99
+    ],
+    "5": [
+      0.41,
+      0.74,
+      1.06,
+      1.39
+    ]
+  },
+  "EXCLUDED_CLASSES": [
+    "CauchyDensity",
+    "WhiteNoise"
+  ],
+  "N_PROJ_SLICED": 64,
+  "SINKHORN_REG": 0.01,
+  "SEED": 0,
+  "RUNTIME_SUBSET_K": 10,
+  "MONTAGE_RES": 128,
+  "MONTAGE_COLS": 10,
+  "PAIR_RES": 32,
+  "allow_sinkhorn_max_points": 16384,
+  "exp": "exp7_dotmark"
+}
