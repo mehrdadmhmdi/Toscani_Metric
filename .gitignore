@@ -8,3 +8,7 @@ __pycache__/
 # generated outputs
 tables/
 _archive/
+
+# data (see README: download DOTmark separately)
+simulation/DOTmark data/
+simulation/_dotgit_backup/

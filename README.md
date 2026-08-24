@@ -7,6 +7,10 @@ The Toscani–Fourier distance is estimated two ways, matching the paper:
 - **Monte Carlo estimator** (`simulation suit 2/utils_ext/toscani_mc.py`) — importance sampling of frequencies on an annulus `{r_min <= ||u|| <= r_max}` with density proportional to `||u||^{-ps}` and analytic normalizing constant `Z` (Section 6.1 of the paper). Used by all synthetic experiments.
 - **FFT estimator** (`utils/metrics.py`, `toscani_metric`) — 2-D DFT of normalized images on the pixel grid, weight `max(||u||, 2π/max(H,W))^{-ps}`, DC term removed. Used by the DOTmark experiments. Note: pixel-index coordinates (not [0,1]^2), so raw values differ from the unit-square convention by the dilation factor `H^{s-d/p}`; all reported comparisons (Spearman, triplet accuracy, ROC, N-RMSE after affine calibration) are invariant to this monotone rescaling per resolution.
 
+## Interactive visualization
+
+`visualization/fourier-embedding.html` is a self-contained interactive essay (open in any browser, no dependencies): Part I builds the classical theory of the characteristic-function embedding visually; Part II runs the paper's main results live — the finiteness window `d/p < s < 1+d/p` (Props. 6/9), Wasserstein control and the scaling obstruction (Thm. 22, Lemma 23), and the `p = 2` energy-kernel MMD identity (Lemma 39, Cor. 40). See `visualization/README.md`.
+
 ## Layout
 
 ```
