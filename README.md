@@ -1,6 +1,6 @@
 # Toscani–Fourier Distance: Numerical Experiments
 
-Code accompanying *"Toscani-Fourier Distance on Probability Measures: Wasserstein Control, Topological Equivalence on Model Classes, and Duality"* (Mohammadi, 2026).
+Code accompanying *"Toscani-Fourier Distance on Probability Measures: Wasserstein Control, Topological Equivalence on Model Classes, and Duality"* (Mohammadi, 2026): [arXiv:2609.23163](https://arxiv.org/abs/2609.23163).
 
 The Toscani–Fourier distance is estimated two ways, matching the paper:
 
